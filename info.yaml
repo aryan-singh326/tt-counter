@@ -11,7 +11,7 @@ project:
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
-  top_module:  "tt_um_yourname_counter"
+  top_module:  "tt_um_aryan_singh326_counter"
 
   # List your project's source files here.
   # Source files must be in ./src and you must list each source file separately, one per line.
@@ -34,12 +34,12 @@ pinout:
 
   # Outputs
   uo[0]: "count0"
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
+  uo[1]: "count1"
+  uo[2]: "count2"
+  uo[3]: "count3"
+  uo[4]: "count4"
+  uo[5]: "count5"
+  uo[6]: "count6"
   uo[7]: "count7"
 
   # Bidirectional pins
